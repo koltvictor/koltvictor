@@ -9,7 +9,7 @@ Fractional CTO and product engineer, Las Vegas / New York. I build products solo
 | [koltstable.com](https://koltstable.com) | live | 180 KB bundle · 96 Lighthouse · search <50 ms |
 | Toren | private beta | 100 interactions · 41 substances · clinician-gated |
 | [inklingapp.org](https://inklingapp.org) | TestFlight | 46/46 eval profiles · 0 personal data |
-| Verso | invite-only | 189 works · every value sourced · 0 prices sent to guests |
+| [Verso](https://holm.gallery) | invite-only | 189 works · every value sourced · 0 prices sent to guests |
 | [lopudmanagement.com](https://lopudmanagement.com) | live | static · 0 runtime dependencies |
 
 *As of Nov 2026.*
