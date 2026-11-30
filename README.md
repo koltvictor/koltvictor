@@ -11,7 +11,7 @@ Fractional CTO and product engineer, Las Vegas / New York. I build products solo
 | [inklingapp.org](https://inklingapp.org) | TestFlight | 46/46 eval profiles · 0 personal data |
 | [lopudmanagement.com](https://lopudmanagement.com) | live | static · 0 runtime dependencies |
 
-*As of Aug 2026.*
+*As of Nov 2026.*
 
 ---
 
@@ -52,6 +52,22 @@ Mental-health screening orientation. Helps someone decide whether what they're f
 - **Accountless, on-device, zero PII.** Crisis support one tap from every screen.
 
 React Native · Expo · TypeScript · Cloudflare Workers · Claude
+
+---
+
+### Verso
+
+Private registrar and market desk for a 189-work photography collection held by three owners. Solo, one month, 99 commits; in use since Nov 1, 2026. Source and site are private; walkthrough on request.
+
+- **The model reads; plain code decides.** Claude turns invoices, lot pages, results pages and alert emails into fields through JSON-schema structured outputs. Whether a sale counts, and which work it belongs to, is decided by tested rules.
+- **A value you can defend.** Only the same print — image, process and size — sold more than six weeks after purchase sets a value; every value links to its sale. Lots match on artist, fuzzy title with digits held exact (#13a is not #13b), size, process and perceptual image hash.
+- **No unsourced output.** A link a model returns survives only if the search actually returned it. Invented links fail tests by design.
+- **Permissions at the data layer.** Owner, advisor, guest. Guest queries are built from a field allowlist, so a price is never fetched for a guest. Share links carry a scope, a 24 h–7 d clock that starts at first open, and a per-link device cap; advisors get an emailed second factor. Magic links and passkeys.
+- **Members-only data, no passwords.** A bookmarklet hands over the page a signed-in owner is viewing, with three transports for sites with strict CSP or isolated windows.
+- **Long AI work behind a 100 s proxy.** Reading runs in the background with polling and resume; long pages are split and read three parts at a time.
+- **Platform.** Next.js App Router with Server Components, 36 Postgres tables via Drizzle, R2 behind short-lived signed URLs, four-width JPEG/WebP derivatives with blurhash, 14 scheduled jobs, nightly off-site backups. 131 unit tests plus Playwright. Desktop Lighthouse 98–100; warm TTFB 9–60 ms.
+
+Next.js · React 19 · TypeScript · PostgreSQL · Drizzle · Cloudflare R2 · Claude · Exa
 
 ---
 
