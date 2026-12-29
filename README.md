@@ -7,7 +7,7 @@ Fractional CTO and product engineer, Las Vegas / New York. I design and build pr
 | System | State | Evidence |
 |---|---|---|
 | [koltstable.com](https://koltstable.com) | live | 180 KB bundle · 96 Lighthouse · search <50 ms |
-| Toren | private beta | 100 interactions · 41 substances · clinician-gated |
+| [torenapp.com](https://torenapp.com) | private beta | 100 interactions · 41 substances · clinician-gated |
 | [inklingapp.org](https://inklingapp.org) | TestFlight | 46/46 eval profiles · 0 personal data |
 | Verso | invite-only | 3 collections · every value sourced · 0 prices sent to guests |
 | Serendip | private | live the day its domain was bought · details withheld deliberately |
@@ -33,7 +33,7 @@ React 19 · TypeScript · Node · PostgreSQL · Redis · Docker · Claude · Gem
 
 ---
 
-### Toren
+### Toren — [torenapp.com](https://torenapp.com)
 
 Native iOS supplement and longevity tracker. Private beta.
 
