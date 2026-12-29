@@ -10,7 +10,7 @@ Fractional CTO and product engineer, Las Vegas / New York. I design and build pr
 | Toren | private beta | 100 interactions · 41 substances · clinician-gated |
 | [inklingapp.org](https://inklingapp.org) | TestFlight | 46/46 eval profiles · 0 personal data |
 | Verso | invite-only | 3 collections · every value sourced · 0 prices sent to guests |
-| Serendip | private | live the day its domain was bought · details withheld on purpose |
+| Serendip | private | live the day its domain was bought · details withheld deliberately |
 | Midlife | private beta | live the day after its first commit · customers walled off in Postgres |
 | [lopudmanagement.com](https://lopudmanagement.com) | live | static · 0 runtime dependencies · client work |
 
