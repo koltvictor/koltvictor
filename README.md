@@ -2,15 +2,17 @@
 
 I treat trust as an engineering problem.
 
-Fractional CTO and product engineer, Las Vegas / New York. I build products solo end-to-end, or architect them and lead the team that ships them. Full case studies at [koltadams.com](https://koltadams.com) — this page is the engineer's cut.
+Fractional CTO and product engineer, Las Vegas / New York. I design and build products end to end, from architecture to interface to infrastructure. I build with AI coding agents; the architecture, the review and the final call are mine. Full case studies at [koltadams.com](https://koltadams.com) — this page is the engineer's cut.
 
 | System | State | Evidence |
 |---|---|---|
 | [koltstable.com](https://koltstable.com) | live | 180 KB bundle · 96 Lighthouse · search <50 ms |
 | Toren | private beta | 100 interactions · 41 substances · clinician-gated |
 | [inklingapp.org](https://inklingapp.org) | TestFlight | 46/46 eval profiles · 0 personal data |
-| [Verso](https://holm.gallery) | invite-only | 3 collections · every value sourced · 0 prices sent to guests |
-| [lopudmanagement.com](https://lopudmanagement.com) | live | static · 0 runtime dependencies |
+| Verso | invite-only | 3 collections · every value sourced · 0 prices sent to guests |
+| Serendip | private | live the day its domain was bought · details withheld on purpose |
+| Midlife | private beta | live the day after its first commit · customers walled off in Postgres |
+| [lopudmanagement.com](https://lopudmanagement.com) | live | static · 0 runtime dependencies · client work |
 
 *As of Dec 2026.*
 
@@ -71,6 +73,20 @@ Private registrar, market desk and archive for a collection of photography, coll
 - **Platform.** Next.js App Router with Server Components, 76 Postgres tables via Drizzle, R2 behind short-lived signed URLs, four-width JPEG/WebP derivatives with blurhash, 28 scheduled jobs, nightly off-site backups. 735 unit tests, including a golden test for every matching mistake found in production, and 240 Playwright checks on desktop and phone, including a second owner's run proving private pieces never show.
 
 Next.js · React 19 · TypeScript · PostgreSQL · Drizzle · Cloudflare R2 · Claude · Exa
+
+---
+
+### Midlife
+
+Inventory and resale app for collectors: watches, leather goods and cars. Private beta; v1 live the day after the first commit.
+
+- **One app, many houses.** Everything a customer owns is reached through one path that drops to a Postgres role able to see a single house. A forgotten filter returns nothing extra, and a test fails if a new table is left outside the wall.
+- **The app drafts, a person confirms.** Claude reads photos and receipts; guesses stay marked until someone checks them, and a paper counts for nothing until it's filed.
+- **Money is whole cents,** and every total traces back to a line on a filed paper. Prices and history are append-only: the app's own database role can't change them.
+- **Buyer pages are built field by field from an allowlist,** and plates and serial numbers are covered in the image file itself. A test plants secrets and must stay green.
+- **Cut-outs run on our own server** in a worker thread, so heavy image work never stalls a page. 128 unit tests and a full browser walk on every push.
+
+Next.js 16 · React 19 · TypeScript · PostgreSQL (row-level security) · Drizzle · Cloudflare R2 · Claude
 
 ---
 
